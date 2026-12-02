@@ -1,0 +1,29 @@
+# Python 3.11
+# Versiones fijadas a partir del entorno conda `house_pricing_A` (verificado el 2026-11-28).
+# Instalar con:  pip install -r requirements.txt
+
+# --- Núcleo: análisis y modelado (usado por los notebooks) ---
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+
+# --- Jupyter: edición y ejecución de los notebooks ---
+jupyterlab==4.6.6
+notebook==7.6.5
+ipykernel==7.4.0
+ipython==9.18.1
+nbconvert==7.17.2
+nbformat==5.11.1
+
+# --- Herramientas de la plantilla cookiecutter (no las usan los notebooks) ---
+loguru==0.7.3
+typer==0.28.0
+tqdm==4.70.1
+python-dotenv==1.2.4
+pyyaml==6.0.3
+ruff==0.17.4
+mkdocs==1.6.1

@@ -1,0 +1,41 @@
+# Configuración del pipeline de house_pricing_A
+# Generado por notebooks/1.1-erick-analisis-variable-objetivo.ipynb (sección 6)
+# Criterio: top 10 por |r| (numéricas) o η (categóricas) contra SalePrice
+
+TARGET: SalePrice
+MODEL_FEATURES:
+- OverallQual
+- Neighborhood
+- GrLivArea
+- ExterQual
+- BsmtQual
+- KitchenQual
+- GarageCars
+- GarageArea
+- TotalBsmtSF
+- 1stFlrSF
+FEATURE_TYPES:
+  continuas:
+  - GrLivArea
+  - GarageArea
+  - TotalBsmtSF
+  - 1stFlrSF
+  discretas:
+  - OverallQual
+  - GarageCars
+  categoricas:
+  - Neighborhood
+  - ExterQual
+  - BsmtQual
+  - KitchenQual
+FEATURE_METRICS:
+  OverallQual: 0.791
+  Neighborhood: 0.739
+  GrLivArea: 0.709
+  ExterQual: 0.691
+  BsmtQual: 0.682
+  KitchenQual: 0.676
+  GarageCars: 0.64
+  GarageArea: 0.623
+  TotalBsmtSF: 0.614
+  1stFlrSF: 0.606

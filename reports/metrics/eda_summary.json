@@ -1,0 +1,291 @@
+{
+  "dataset": {
+    "file": "data/raw/train.csv",
+    "n_rows": 1460,
+    "n_columns": 81,
+    "n_duplicated_rows": 0,
+    "n_duplicated_ids": 0
+  },
+  "features": {
+    "n_numeric_excluding_id_target": 36,
+    "n_categorical": 43,
+    "numeric_low_cardinality_le15": {
+      "HalfBath": 3,
+      "BsmtHalfBath": 3,
+      "FullBath": 4,
+      "BsmtFullBath": 4,
+      "Fireplaces": 4,
+      "KitchenAbvGr": 4,
+      "GarageCars": 5,
+      "YrSold": 5,
+      "PoolArea": 8,
+      "BedroomAbvGr": 8,
+      "OverallCond": 9,
+      "OverallQual": 10,
+      "TotRmsAbvGrd": 12,
+      "MoSold": 12,
+      "MSSubClass": 15
+    },
+    "dtype_counts": {
+      "str": 43,
+      "int64": 35,
+      "float64": 3
+    }
+  },
+  "missing_values": {
+    "n_columns_with_missing": 19,
+    "by_column": {
+      "PoolQC": {
+        "n_missing": 1453,
+        "pct": 99.52,
+        "na_means_absence": true
+      },
+      "MiscFeature": {
+        "n_missing": 1406,
+        "pct": 96.3,
+        "na_means_absence": true
+      },
+      "Alley": {
+        "n_missing": 1369,
+        "pct": 93.77,
+        "na_means_absence": true
+      },
+      "Fence": {
+        "n_missing": 1179,
+        "pct": 80.75,
+        "na_means_absence": true
+      },
+      "MasVnrType": {
+        "n_missing": 872,
+        "pct": 59.73,
+        "na_means_absence": false
+      },
+      "FireplaceQu": {
+        "n_missing": 690,
+        "pct": 47.26,
+        "na_means_absence": true
+      },
+      "LotFrontage": {
+        "n_missing": 259,
+        "pct": 17.74,
+        "na_means_absence": false
+      },
+      "GarageType": {
+        "n_missing": 81,
+        "pct": 5.55,
+        "na_means_absence": true
+      },
+      "GarageYrBlt": {
+        "n_missing": 81,
+        "pct": 5.55,
+        "na_means_absence": false
+      },
+      "GarageFinish": {
+        "n_missing": 81,
+        "pct": 5.55,
+        "na_means_absence": true
+      },
+      "GarageQual": {
+        "n_missing": 81,
+        "pct": 5.55,
+        "na_means_absence": true
+      },
+      "GarageCond": {
+        "n_missing": 81,
+        "pct": 5.55,
+        "na_means_absence": true
+      },
+      "BsmtExposure": {
+        "n_missing": 38,
+        "pct": 2.6,
+        "na_means_absence": true
+      },
+      "BsmtFinType2": {
+        "n_missing": 38,
+        "pct": 2.6,
+        "na_means_absence": true
+      },
+      "BsmtQual": {
+        "n_missing": 37,
+        "pct": 2.53,
+        "na_means_absence": true
+      },
+      "BsmtCond": {
+        "n_missing": 37,
+        "pct": 2.53,
+        "na_means_absence": true
+      },
+      "BsmtFinType1": {
+        "n_missing": 37,
+        "pct": 2.53,
+        "na_means_absence": true
+      },
+      "MasVnrArea": {
+        "n_missing": 8,
+        "pct": 0.55,
+        "na_means_absence": false
+      },
+      "Electrical": {
+        "n_missing": 1,
+        "pct": 0.07,
+        "na_means_absence": false
+      }
+    },
+    "masvnrtype_check": {
+      "raw_text_None": 864,
+      "raw_text_NA": 8,
+      "nan_with_area_0": 859,
+      "nan_with_area_gt0": 5
+    },
+    "garageyrblt_nan_equals_no_garage": true
+  },
+  "target": {
+    "name": "SalePrice",
+    "count": 1460,
+    "mean": 180921.1959,
+    "median": 163000.0,
+    "std": 79442.5029,
+    "min": 34900.0,
+    "q1": 129975.0,
+    "q3": 214000.0,
+    "max": 755000.0,
+    "skewness": 1.8829,
+    "kurtosis": 6.5363,
+    "skewness_log1p": 0.1213,
+    "kurtosis_log1p": 0.8095
+  },
+  "outliers": {
+    "note": "Diagnóstico solamente; no se elimina ninguna fila en el EDA.",
+    "iqr_rule": {
+      "SalePrice": {
+        "lower_bound": 3937.5,
+        "upper_bound": 340037.5,
+        "n_outliers": 61.0,
+        "pct_outliers": 4.18
+      },
+      "GrLivArea": {
+        "lower_bound": 158.62,
+        "upper_bound": 2747.62,
+        "n_outliers": 31.0,
+        "pct_outliers": 2.12
+      },
+      "LotArea": {
+        "lower_bound": 1481.5,
+        "upper_bound": 17673.5,
+        "n_outliers": 69.0,
+        "pct_outliers": 4.73
+      },
+      "TotalBsmtSF": {
+        "lower_bound": 42.0,
+        "upper_bound": 2052.0,
+        "n_outliers": 61.0,
+        "pct_outliers": 4.18
+      },
+      "GarageArea": {
+        "lower_bound": -27.75,
+        "upper_bound": 938.25,
+        "n_outliers": 21.0,
+        "pct_outliers": 1.44
+      },
+      "1stFlrSF": {
+        "lower_bound": 118.12,
+        "upper_bound": 2155.12,
+        "n_outliers": 20.0,
+        "pct_outliers": 1.37
+      }
+    },
+    "grlivarea_gt_4000": {
+      "threshold": 4000,
+      "rows": [
+        {
+          "Id": 1299,
+          "GrLivArea": 5642,
+          "SalePrice": 160000,
+          "OverallQual": 10,
+          "SaleCondition": "Partial",
+          "Neighborhood": "Edwards"
+        },
+        {
+          "Id": 524,
+          "GrLivArea": 4676,
+          "SalePrice": 184750,
+          "OverallQual": 10,
+          "SaleCondition": "Partial",
+          "Neighborhood": "Edwards"
+        },
+        {
+          "Id": 1183,
+          "GrLivArea": 4476,
+          "SalePrice": 745000,
+          "OverallQual": 10,
+          "SaleCondition": "Abnorml",
+          "Neighborhood": "NoRidge"
+        },
+        {
+          "Id": 692,
+          "GrLivArea": 4316,
+          "SalePrice": 755000,
+          "OverallQual": 10,
+          "SaleCondition": "Normal",
+          "Neighborhood": "NoRidge"
+        }
+      ]
+    }
+  },
+  "correlations_with_target": {
+    "method": "pearson",
+    "top": {
+      "OverallQual": 0.791,
+      "GrLivArea": 0.7086,
+      "GarageCars": 0.6404,
+      "GarageArea": 0.6234,
+      "TotalBsmtSF": 0.6136,
+      "1stFlrSF": 0.6059,
+      "FullBath": 0.5607,
+      "TotRmsAbvGrd": 0.5337,
+      "YearBuilt": 0.5229,
+      "YearRemodAdd": 0.5071,
+      "GarageYrBlt": 0.4864,
+      "MasVnrArea": 0.4775,
+      "Fireplaces": 0.4669,
+      "BsmtFinSF1": 0.3864,
+      "LotFrontage": 0.3518
+    },
+    "high_collinearity_pairs_abs_gt_0.8": [
+      {
+        "var_1": "GarageCars",
+        "var_2": "GarageArea",
+        "abs_pearson": 0.882
+      },
+      {
+        "var_1": "YearBuilt",
+        "var_2": "GarageYrBlt",
+        "abs_pearson": 0.826
+      },
+      {
+        "var_1": "GrLivArea",
+        "var_2": "TotRmsAbvGrd",
+        "abs_pearson": 0.825
+      },
+      {
+        "var_1": "TotalBsmtSF",
+        "var_2": "1stFlrSF",
+        "abs_pearson": 0.82
+      }
+    ]
+  },
+  "neighborhood_median_saleprice": {
+    "min": 88000.0,
+    "lowest": "MeadowV",
+    "max": 315000.0,
+    "highest": "NridgHt"
+  },
+  "figures": [
+    "reports/figures/01_eda-missing_values.png",
+    "reports/figures/01_eda-saleprice_distribution.png",
+    "reports/figures/01_eda-outliers_grlivarea.png",
+    "reports/figures/01_eda-top_correlations.png",
+    "reports/figures/01_eda-correlation_heatmap.png",
+    "reports/figures/01_eda-categorical_vs_saleprice.png"
+  ]
+}
