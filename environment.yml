@@ -20,4 +20,5 @@ dependencies:
   - pip:
     - python-dotenv
     - mkdocs
+    - mlflow==3.18.0
     - -e .

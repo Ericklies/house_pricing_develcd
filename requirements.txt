@@ -11,6 +11,10 @@ matplotlib==3.11.2
 seaborn==0.13.2
 joblib==1.6.0
 
+# --- Tracking de experimentos y Model Registry ---
+# Backend: sqlite:///mlflow.db | artifacts: ./mlruns | UI: mlflow ui --backend-store-uri sqlite:///mlflow.db
+mlflow==3.18.0
+
 # --- Jupyter: edición y ejecución de los notebooks ---
 jupyterlab==4.6.6
 notebook==7.6.5
